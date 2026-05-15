@@ -1,0 +1,27 @@
+{
+  "name": "watch-domain",
+  "version": "1.0.0",
+  "description": "Auto-bootstrap domain-analysis folder for any project, then enforce Watch → Read → Think → Check → Code workflow",
+  "trigger": "/watch-domain",
+  "author": "community",
+  "license": "MIT",
+  "includes": ["SKILL.md", "README.md", "reference/"],
+  "tags": ["workflow", "discipline", "planning", "architecture", "domain-analysis", "reference"],
+  "supportedStacks": [
+    "nodejs-typescript",
+    "nodejs-javascript",
+    "python",
+    "go",
+    "rust",
+    "ruby",
+    "php",
+    "java",
+    "dotnet",
+    "generic"
+  ],
+  "installInstructions": {
+    "windows": "powershell -ExecutionPolicy Bypass -File install.ps1",
+    "linux": "chmod +x install.sh && ./install.sh",
+    "macos": "chmod +x install.sh && ./install.sh"
+  }
+}
